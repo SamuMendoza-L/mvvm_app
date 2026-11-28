@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "512950470890",
+    "project_id": "actividad-mvvm",
+    "storage_bucket": "actividad-mvvm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512950470890:android:54fdd2fd429e69c0c5ef93",
+        "android_client_info": {
+          "package_name": "co.edu.iue.mvvm_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCURyKsj5FWoiIXlUWWJ8GcpSg8gPLvO-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
